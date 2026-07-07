@@ -1,0 +1,19 @@
+{
+  "name": "cohoncave-bot",
+  "version": "1.0.0",
+  "description": "Bot kinh tế ảo + cá cược cho server CoHonCave (tiền tệ: Vàng Mã)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node src/deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.1"
+  }
+}
